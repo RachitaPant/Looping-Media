@@ -1,0 +1,45 @@
+{
+  "output": "../cozy-cat-picnic-1hour.mp4",
+  "duration": "1h",
+  "video": {
+    "transition": "fade",
+    "transition_seconds": 1.5,
+    "crf": 24,
+    "preset": "slow",
+    "scenes": [
+      {
+        "path": "../PixVerse_V6_Image_Text_540P_Animate_this_cozy_.mp4",
+        "loop": "xfade",
+        "overlap": 1.0
+      }
+    ]
+  },
+  "audio": {
+    "bitrate": "192k",
+    "fade_in": 4,
+    "fade_out": 4,
+    "limit": 0.95,
+    "layers": [
+      {
+        "path": "../goldensoundlabs-bouncy-birds-energetic-opening-501862.mp3",
+        "type": "bed",
+        "volume": 1.0,
+        "overlap": 2.0
+      },
+      {
+        "path": "../yodguard-sweet-bird-chirping-1-535477.mp3",
+        "type": "periodic",
+        "volume": 0.3,
+        "gaps": [37, 53, 29, 61],
+        "fade": 0.05
+      },
+      {
+        "path": "../km007-cafe-ambience-9263.mp3",
+        "type": "periodic",
+        "volume": 0.2,
+        "every": 290,
+        "fade": 4
+      }
+    ]
+  }
+}
